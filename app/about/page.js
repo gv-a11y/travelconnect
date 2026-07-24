@@ -1,11 +1,11 @@
-export default function About() {
+export default function Home() {
   return (
     <div>
-      <h1>About Page</h1>
+      <h1>Student Information</h1>
 
-      <p>
-        This is my first Next.js work. I'm Godwin Vincent from S5 CSE-C.
-      </p>
+      <p><b>Name:</b> Jowin J Nalpat</p>
+
+      <p><b>Class:</b> 2nd Year B.Tech CSE</p>
     </div>
   );
 }
